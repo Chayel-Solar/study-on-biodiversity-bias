@@ -1,0 +1,39 @@
+
+# Private research data
+data/
+results/
+*.csv
+*.gpkg
+*.tif
+*.zip
+*.db
+*.sqlite
+*.sqlite3
+
+# Credentials
+.env
+.streamlit/secrets.toml
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# PyCharm and macOS
+.idea/
+.DS_Store
+data/
+results/
+.venv/
+.idea/
+__pycache__/
+.DS_Store
+*.csv
+*.gpkg
+*.tif
+*.zip
+*.db
+*.sqlite*
+.env
+.streamlit/secrets.toml
