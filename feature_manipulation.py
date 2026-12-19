@@ -5,6 +5,9 @@
 # Features: Road density and trail density (km/km²)
 # Exports: grid_accessibility.gpkg, grid_accessibility.csv
 
+import geopandas as gpd
+import matplotlib.pyplot as plt
+
 grid = gpd.read_file(
     "data/processed/grid.gpkg"
 )
