@@ -24,33 +24,33 @@ A second part of the project links original field observations from December 202
 
 1. Clone the repository with the command below. This downloads the scripts into a new folder.
 
-```bash
-git clone https://github.com/Chayel-Solar/study-on-biodiversity-bias.git
-```
+   ```bash
+   git clone https://github.com/Chayel-Solar/study-on-biodiversity-bias.git
+   ```
 
 2. Move into the project folder. All scripts use paths that start from this folder.
 
-```bash
-cd study-on-biodiversity-bias
-```
+   ```bash
+   cd study-on-biodiversity-bias
+   ```
 
 3. Create a virtual environment, which is an isolated space for the project libraries.
 
-```bash
-python -m venv .venv
-```
+   ```bash
+   python -m venv .venv
+   ```
 
 4. Activate the virtual environment. Your terminal prompt should now begin with `(.venv)`.
 
-```bash
-source .venv/bin/activate
-```
+   ```bash
+   source .venv/bin/activate
+   ```
 
 5. Install the libraries the scripts import. The repository has no requirements file yet, so this list comes from the import statements.
 
-```bash
-pip install pandas numpy matplotlib geopandas shapely pyogrio pyproj requests rasterio scikit-learn
-```
+   ```bash
+   pip install pandas numpy matplotlib geopandas shapely pyogrio pyproj requests rasterio scikit-learn
+   ```
 
 6. Create the folders `data/raw/`, `data/processed/`, and `results/`. Git ignores the data and results folders, so they are not in the clone.
 
